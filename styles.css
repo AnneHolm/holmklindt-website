@@ -481,3 +481,14 @@ footer a:not(.brand) { text-underline-offset: 4px; }
 
 /* Eget kabinet vises i illustrationens fulde bredde. */
 .electronics-feature .presentation-art img { aspect-ratio: 4 / 3; }
+
+/* Fælles baggrund for stregtegninger og deres billedtekster. */
+.electronics-feature .presentation-art,
+.presentation-examples .print-card { background: var(--cream); }
+.electronics-feature .presentation-art img,
+.presentation-examples .print-card img {
+  filter: brightness(1.12);
+  mix-blend-mode: multiply;
+}
+.electronics-feature .presentation-art:hover img,
+.presentation-examples .print-card:hover img { filter: brightness(1.12); }
