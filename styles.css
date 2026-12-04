@@ -444,7 +444,7 @@ footer a:not(.brand) { text-underline-offset: 4px; }
   z-index: -1;
   inset: 0;
   pointer-events: none;
-  background-image: url("assets/baggrund/vaerksted-skitser.webp");
+  background-image: url("assets/baggrund/vaerksted-elektronik-skitser.webp");
   background-repeat: repeat;
   background-size: 1120px 1120px;
   background-position: center top;
