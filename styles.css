@@ -433,12 +433,12 @@ footer a:not(.brand) { text-underline-offset: 4px; }
 .presentation-examples .print-card:hover img { transform: scale(1.015); filter: none; }
 
 /* Diskrete værkstedsskitser på lyse baggrunde. */
-.home .hero, .projects, .about, .page-intro, .page-gallery, .electronics-showcase {
+.home .hero, .projects, .about, .page-intro, .page-gallery {
   position: relative;
   isolation: isolate;
 }
 .home .hero::before, .projects::before,
-.about::before, .page-intro::before, .page-gallery::before, .electronics-showcase::before {
+.about::before, .page-intro::before, .page-gallery::before {
   content: "";
   position: absolute;
   z-index: -1;
@@ -453,14 +453,14 @@ footer a:not(.brand) { text-underline-offset: 4px; }
 .projects::before, .page-gallery::before { background-position: right 60px; }
 @media (max-width: 620px) {
   .home .hero::before, .projects::before,
-  .about::before, .page-intro::before, .page-gallery::before, .electronics-showcase::before {
+  .about::before, .page-intro::before, .page-gallery::before {
     background-size: 860px 860px;
     opacity: .11;
   }
 }
 @media print {
   .home .hero::before, .projects::before,
-  .about::before, .page-intro::before, .page-gallery::before, .electronics-showcase::before { display: none; }
+  .about::before, .page-intro::before, .page-gallery::before { display: none; }
 }
 
 /* A quiet green introduction between the white hero and sand services. */
