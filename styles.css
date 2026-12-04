@@ -471,3 +471,10 @@ footer a:not(.brand) { text-underline-offset: 4px; }
 }
 .intro .eyebrow { color: #dce4d8; }
 .intro-copy { color: #f0f1e9; }
+
+/* Grøn ramme om værkstedets projekter. */
+.projects { color: var(--paper); background: var(--green); }
+.projects::before { display: none; }
+.projects .section-heading .eyebrow { color: #dce4d8; }
+.projects .section-heading > p:last-child { color: #f0f1e9; }
+.projects .project-card:focus-visible { outline-color: var(--paper); }
