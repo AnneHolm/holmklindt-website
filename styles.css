@@ -225,7 +225,7 @@ footer p:last-child { text-align: right; }
 .capabilities { background: var(--cream); }
 .capabilities-heading { display: grid; grid-template-columns: 1.2fr 1fr; gap: 7vw; align-items: end; margin-bottom: 60px; }
 .capabilities-heading > p { max-width: 520px; margin: 0; font-size: 18px; line-height: 1.7; }
-.capability-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 28px; }
+.capability-grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 28px; }
 .capability { border-top: 1px solid var(--line); padding-top: 24px; }
 .capability-number { display: grid; place-items: center; width: 48px; height: 48px; margin-bottom: 26px; border-radius: 50%; color: white; background: var(--green); font-size: 13px; letter-spacing: .08em; }
 .capability:nth-child(2) .capability-number { background: var(--clay); }
