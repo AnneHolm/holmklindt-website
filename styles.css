@@ -306,7 +306,7 @@ h2 { font-size: clamp(28px, 3.2vw, 44px); line-height: 1.18; }
 .button { min-height: 48px; padding: 14px 20px; border-radius: 3px; font-size: 13px; font-weight: 500; transition: background .2s; }
 .button:hover { background: #4b6151; color: white; }
 .home .hero { display: grid; grid-template-columns: 1fr 1.1fr; align-items: center; gap: 5vw; min-height: 640px; padding: 52px 6vw 80px; color: var(--ink); background: var(--paper); }
-.home .hero > img { position: relative; inset: auto; grid-column: 2; grid-row: 1; width: 100%; height: 550px; object-fit: cover; object-position: 45% center; border-radius: 1px; }
+.home .hero > img { position: relative; inset: auto; grid-column: 2; grid-row: 1; width: 100%; height: 550px; object-fit: contain; }
 .home .hero-shade { display: none; }
 .home .hero-content { position: relative; inset: auto; grid-column: 1; grid-row: 1; width: 100%; padding: 20px 0; }
 .home .hero h1 { font-size: clamp(36px, 3.8vw, 54px); line-height: 1.14; }
@@ -492,3 +492,19 @@ footer a:not(.brand) { text-underline-offset: 4px; }
 }
 .electronics-feature .presentation-art:hover img,
 .presentation-examples .print-card:hover img { filter: brightness(1.12); }
+
+.skills-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 36px; margin-top: 40px; }
+.skills-grid .print-card { aspect-ratio: 4 / 3; background: transparent; }
+.skills-grid img { object-fit: contain; mix-blend-mode: multiply; }
+.lightbox-image { background: var(--cream); }
+.skills-grid figcaption { display: none; }
+.skills-grid h3 { margin: 20px 0 12px; font-size: 24px; letter-spacing: 0; }
+.skills-grid p { margin: 0; line-height: 1.7; }
+.company .intro-copy { color: var(--ink); }
+.company .button { margin-top: 24px; }
+@media (max-width: 900px) {
+  .skills-grid { grid-template-columns: 1fr; max-width: 540px; margin-inline: auto; }
+}
+@media (max-width: 380px) {
+  .home .hero h1 { font-size: 27px; }
+}
