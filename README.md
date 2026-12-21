@@ -1,46 +1,50 @@
 # HolmKlindt.dk
 
-Første designudkast til HolmKlindt - en responsiv, statisk hjemmeside uden byggeproces eller eksterne JavaScript-afhængigheder.
+Anne Holms portfolio om elektronik, programmering og 3D-print, med speciale i CAN-bus i varebiler og arbejdskøretøjer.
+
+Siden er én statisk side uden byggeproces, framework eller eksterne JavaScript-afhængigheder. Den udgives med GitHub Pages fra branch `main` på domænet holmklindt.dk.
+
+## Design
+
+Siden er bygget som et teknisk datablad: roligt, nøgternt og uden reklamesprog.
+
+- Lys baggrund (`#f8f7f3`) med mørkegrøn (`#2f5d46`) som eneste accentfarve.
+- Skrifterne er IBM Plex Sans til tekst og IBM Plex Mono til etiketter, teknologier og billedtekster. De hentes fra Google Fonts.
+- HK-monogrammet står i headeren, og stregtegningerne er sidens personlige præg.
+
+## Sidens indhold
+
+1. **Forside:** navn, overskrift, kort præsentation og stregtegningen af pickup og kassevogn.
+2. **Mine kompetencer:** én række pr. område med nummeretiket, beskrivelse, eventuel stregtegning og links til de projekter, der viser kompetencen. Under rækkerne står listen over teknologier.
+3. **Udvalgte projekter:** foldbare rækker med en kort beskrivelse og eventuelle skærmbilleder eller billeder.
+4. **Footer:** kun mail og GitHub.
+
+## Filer
+
+- `index.html`: hele siden og alle tekster.
+- `styles.css`: design og mobilvisning.
+- `script.js`: mobilmenu, årstal i footeren, billedforstørrelse og udfoldning af projekter, når der linkes til dem.
+- `assets/logo/`: HK-monogrammet i hvid og grøn (`holmklindt-monogram-groen.svg` bruges i headeren) samt favicon.
+- `assets/praesentation/`: stregtegninger til forsiden og kompetencerne.
+- `assets/projekter/can-bus/`: billeder og skærmbillede fra CAN-REngineer og CAN-bus-modulet.
+- `assets/projekter/port-control/`: skærmbilleder fra Port Control-appen.
+
+De øvrige mapper i `assets/` stammer fra tidligere versioner af siden og bruges ikke længere.
+
+## Sådan tilføjes indhold
+
+**En ny kompetence:** kopiér en `<article class="skill">` i `index.html` og ret nummer, overskrift, tekst og projektlinks. Skal rækken have en stregtegning, bruges klassen `skill has-art` med en `<figure class="skill-art print-card">`. Husk at rette antallet af områder ("05 områder") i sektionens overskrift.
+
+**Et nyt projekt:** kopiér en `<details>` under "Udvalgte projekter" og giv den et unikt `id`. Et link fra en kompetence til `#det-id` folder projektet ud. Billeder lægges i en ny mappe under `assets/projekter/` og indsættes som `<figure class="print-card">`, så de kan forstørres. Brug WebP, og giv alle billeder en beskrivende `alt`-tekst.
+
+**En ny teknologi:** tilføj den i listen under "Teknologier", adskilt med ` · `.
 
 ## Lokal visning
 
-Åbn `index.html` direkte i en browser. Teksterne kan rettes direkte i filen, og billederne ligger samlet i mappen `assets`.
+Åbn `index.html` direkte i en browser.
 
-## Udgivelse
+## Afgørelser om indhold
 
-Mappen kan uploades direkte til en statisk host som Cloudflare Pages. Sæt build command til tom og output directory til `/`.
-
-## Indhold
-
-- `index.html`: Den enkle forside med tre klikbare værkstedskasser
-- `3d-tegninger.html`: CAD-modeller og 3D-tegninger
-- `3d-print.html`: Prototyper og færdige 3D-print
-- `projekter.html`: Betonbordet, terrasseloungen og kommende byggeprojekter
-- `styles.css`: Design og mobilvisning
-- `script.js`: Mobilmenu og automatisk årstal
-- `assets/forside/`: Forsidens hovedbillede
-- `assets/logo/`: Monogram og favicon i SVG-format
-- `assets/huset/`: Huset, rummene og husgalleriet
-- `assets/rumideer/`: Visualiseringer af værelser og stuer
-- `assets/livet/`: Personlige billeder og hverdagsglimt
-- `assets/projekter/3d-print/`: CAD-tegninger, prototyper og færdige 3D-print
-- `assets/projekter/betonbord/`: Skitser, proces og det færdige betonbord
-- `assets/projekter/terrasselounge/`: Byggeproces og den færdige terrasselounge
-- `assets/om-os/`: Billeder af Anne og Bente
-- `assets/afslutning/`: Sidens afsluttende baggrundsbillede
-
-Rumidéerne er markeret som visualiseringer på selve siden. Hverdagsbillederne og alle visualiseringer er optimeret til web og renset for metadata.
-
-Galleriet "Livet omkring os" bruger små kvadratiske billeder. Hvert billede kan klikkes op i stor størrelse med frem/tilbage-navigation. Nye billeder tilføjes ved at kopiere en eksisterende `<figure class="everyday-card ...">` i `index.html` og ændre filnavn, billedbeskrivelse og billedtekst.
-
-Forsidens tre værkstedskasser linker til hver sin HTML-side. 3D-printgalleriet bruger den klikbare billedvisning. Nye billeder lægges i `assets/projekter/3d-print/` og tilføjes ved at kopiere en eksisterende `<figure class="print-card">` på den relevante side.
-
-Betonbordets procesgalleri er også klikbart. Nye billeder lægges i `assets/projekter/betonbord/` og tilføjes ved at kopiere en eksisterende `<figure class="concrete-card">` i `index.html`.
-
-Terrasseloungens procesgalleri bruger billeder fra `assets/projekter/terrasselounge/`. Nye billeder tilføjes ved at kopiere en eksisterende `<figure class="terrace-card">` i `index.html`.
-
-Kontaktadressen på siden er `hej@holmklindt.dk`.
-
-## Før offentliggørelse
-
-Husbillederne i dette udkast er hentet fra den fremsendte salgsopstilling og er kun brugt til privat designafprøvning. Kontrollér brugsretten eller erstat dem med egne billeder, før siden offentliggøres.
+- Projekter, som tilhører en tidligere arbejdsgiver, vises kun som kompetence, uden produktnavne og layouts.
+- Siden indeholder ikke private billeder, adresse eller telefonnummer.
+- IT-drift, hjemmesider, AI og LinkedIn er ikke med.
