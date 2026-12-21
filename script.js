@@ -62,3 +62,17 @@ if (galleryItems.length) {
     if (event.key === 'ArrowRight') showImage(currentIndex + 1);
   });
 }
+
+// Åbn et projekt, når der linkes til det fra en kompetence.
+const openLinkedProject = () => {
+  const target = location.hash && document.querySelector(location.hash);
+  if (target instanceof HTMLDetailsElement) target.open = true;
+};
+window.addEventListener('hashchange', openLinkedProject);
+document.querySelectorAll('a[href^="#"]').forEach((link) => {
+  link.addEventListener('click', () => {
+    const target = document.querySelector(link.getAttribute('href'));
+    if (target instanceof HTMLDetailsElement) target.open = true;
+  });
+});
+openLinkedProject();
