@@ -69,4 +69,10 @@ const openLinkedProject = () => {
   if (target instanceof HTMLDetailsElement) target.open = true;
 };
 window.addEventListener('hashchange', openLinkedProject);
+document.querySelectorAll('a[href^="#"]').forEach((link) => {
+  link.addEventListener('click', () => {
+    const target = document.querySelector(link.getAttribute('href'));
+    if (target instanceof HTMLDetailsElement) target.open = true;
+  });
+});
 openLinkedProject();
