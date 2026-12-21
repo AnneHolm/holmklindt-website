@@ -17,7 +17,7 @@ Siden er bygget som et teknisk datablad: roligt, nøgternt og uden reklamesprog.
 1. **Forside:** navn, overskrift, kort præsentation og stregtegningen af pickup og kassevogn.
 2. **Mine kompetencer:** én række pr. område med nummeretiket, beskrivelse, eventuel stregtegning og links til de projekter, der viser kompetencen. Under rækkerne står listen over teknologier.
 3. **Udvalgte projekter:** foldbare rækker med en kort beskrivelse og eventuelle skærmbilleder eller billeder.
-4. **Footer:** kun mail og GitHub.
+4. **Footer:** kun mail, GitHub og LinkedIn.
 
 ## Filer
 
@@ -47,4 +47,4 @@ De øvrige mapper i `assets/` stammer fra tidligere versioner af siden og bruges
 
 - Projekter, som tilhører en tidligere arbejdsgiver, vises kun som kompetence, uden produktnavne og layouts.
 - Siden indeholder ikke private billeder, adresse eller telefonnummer.
-- IT-drift, hjemmesider, AI og LinkedIn er ikke med.
+- IT-drift, hjemmesider og AI er ikke med.
