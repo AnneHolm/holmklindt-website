@@ -17,13 +17,14 @@ Siden er bygget som et teknisk datablad: roligt, nøgternt og uden reklamesprog.
 1. **Forside:** navn, overskrift, kort præsentation og stregtegningen af pickup og kassevogn.
 2. **Mine kompetencer:** én række pr. område med nummeretiket, beskrivelse, eventuel stregtegning og links til de projekter, der viser kompetencen. Under rækkerne står listen over teknologier.
 3. **Udvalgte projekter:** foldbare rækker med en kort beskrivelse og eventuelle skærmbilleder eller billeder.
-4. **Footer:** kun mail, GitHub og LinkedIn.
+4. **Footer:** mail, GitHub, LinkedIn og et link til budgettet.
 
 ## Filer
 
 - `index.html`: hele siden og alle tekster.
 - `styles.css`: design og mobilvisning.
 - `script.js`: mobilmenu, årstal i footeren, billedforstørrelse og udfoldning af projekter, når der linkes til dem.
+- `budget/index.html`: budgetberegner bag login. Indholdet er krypteret, så filen kan ikke redigeres direkte.
 - `assets/logo/`: HK-monogrammet i hvid og grøn (`holmklindt-monogram-groen.svg` bruges i headeren) samt favicon.
 - `assets/praesentation/`: stregtegninger til forsiden og kompetencerne.
 - `assets/projekter/can-bus/`: billeder og skærmbillede fra CAN-REngineer og CAN-bus-modulet.
